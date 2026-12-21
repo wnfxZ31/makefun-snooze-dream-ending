@@ -8,17 +8,19 @@ spoiler wording gives the bargaining a straight face. It is
 one sentence, spoken to the alarm, asking for exactly the
 five minutes the brief names, and it sounds like a real
 sleepy person negotiating rather than a gag aimed over the
-alarm's head. Every word earns its place: dreams, finally,
-rested and spoil carry the whole comic idea.
+alarm's head. Revision: the alarm is now the would-be spoiler
+and real mornings keep cancelling the rested ending, which
+sharpens the villain and the stakes without losing the
+sleepy politeness of the opening plea.
 """
 
 import os
 import stat
 
 LINE = (
-    "Five more minutes, please — my dream just reached the part "
-    "where I finally wake up rested, and I refuse to spoil the "
-    "ending."
+    "Please, five more minutes — my dream finally reached the "
+    "part where I wake up rested, and I'm not letting an alarm "
+    "spoil the one ending real mornings keep cancelling."
 )
 LIMIT = 200
 
